@@ -1,0 +1,225 @@
+/* RESET + BODY */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;   /* LIGHT BACKGROUND */
+    color: #000;
+}
+
+/* HEADER */
+header {
+    background: #000;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* SEARCH */
+.search {
+    margin-top: 10px;
+    padding: 8px;
+    width: 60%;
+    border-radius: 5px;
+    border: none;
+}
+
+/* NAVBAR */
+nav {
+    background: #333;
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #ff9800;
+}
+
+/* HERO SECTION (ONLY DARK AREA) */
+.hero {
+    height: 400px;
+    background-image: url('back img2.jpg');
+    background-size: cover;
+    background-position: center;
+
+    /* DARK OVERLAY ONLY HERE */
+    background-color: rgba(0,0,0,0.6);
+    background-blend-mode: darken;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* HERO TEXT */
+.hero-text {
+    color: white;
+    text-align: center;
+    background: rgba(0,0,0,0.5);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* CONTAINER */
+.container {
+    text-align: center;
+    padding: 30px;
+}
+
+ /* PRODUCT CARD */
+.product {
+    display: inline-block;
+    width: 220px;
+    margin: 15px;
+    padding: 15px;
+    background: white;   /* LIGHT CARD */
+    color: black;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    position: relative;
+    transition: 0.3s;
+    border-radius: 10px;
+}
+
+/* PRODUCT IMAGE */
+.product img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* HOVER EFFECT */
+.product:hover {
+    transform: scale(1.05);
+}
+
+
+/* WISHLIST */
+.wishlist {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    cursor: pointer;
+}
+
+/* BUTTON */
+button {
+    padding: 10px 15px;
+    background: #ff9800;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: black;
+}
+
+/* OFFER CARD FIX */
+.offer-card {
+    display: inline-block;
+    width: 220px;
+    margin: 15px;
+    padding: 15px;
+    background: white;
+    position: relative;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    transition: 0.3s;
+
+    text-align: center;   /* ✅ SAB CENTER */
+}
+
+/* IMAGE */
+.offer-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* TEXT FIX */
+.offer-card h3,
+.offer-card p {
+    margin: 5px 0;
+}
+
+/* PRICE */
+.old-price {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.new-price {
+    color: green;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* BUTTON */
+.offer-card button {
+    margin-top: 10px;
+}
+
+/* HOVER */
+.offer-card:hover {
+    transform: scale(1.05);
+}
+
+/* FOOTER */
+footer {
+    background: #000;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+.category {
+    display: inline-block;
+    width: 260px;
+    margin: 20px;
+    padding: 15px;
+    background: white;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.category img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.category:hover {
+    transform: scale(1.05);
+}
+/* CONTACT BOX */
+.contact-box {
+    background: #ff9800;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* QR CODE */
+.qr {
+    width: 200px;
+    margin-top: 10px;
+}
+
+/* REVIEWS */
+.review {
+    background: white;
+    padding: 15px;
+    margin: 10px;
+    box-shadow: 0 0 5px gray;
+    border-radius: 5px;
+}
